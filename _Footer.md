@@ -1,0 +1,1 @@
+2022 © copyright build with ♥ by [Manas](https://github.com/itsmanas-ra)
